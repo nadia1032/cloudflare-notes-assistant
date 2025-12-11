@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>AI Notes Assistant</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI Notes Assistant</h1>
+
+    <div class="editor">
+      <input id="title" placeholder="Title (optional)" />
+      <textarea id="note" placeholder="Write your note here..."></textarea>
+      <div class="controls">
+        <button id="saveBtn">Save Note</button>
+        <button id="summBtn">Summarize</button>
+      </div>
+    </div>
+
+    <div id="output"></div>
+
+    <h2>Saved Notes</h2>
+    <div id="notesList"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
